@@ -13,7 +13,7 @@ export default function ThemeToggle() {
   }, []);
 
   function toggle() {
-    const next = theme === "dark" ? "light" : "dark";
+    const next = theme === "dark" ? "dark" : "light";
     document.documentElement.dataset.theme = next;
     try {
       window.localStorage.setItem("shallow/deepCopy-theme", next);
